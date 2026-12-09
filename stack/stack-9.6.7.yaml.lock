@@ -5,15 +5,15 @@
 
 packages:
 - completed:
-    commit: 1bcb9bd0668bba216bfd8efb399b47659140ab67
+    commit: 6fac99044ff82b540dd306881526541d83a97d8c
     git: https://github.com/codedownio/notebook-language-server-core.git
     name: notebook-language-server-core
     pantry-tree:
-      sha256: 2bae7c4cdafc14070888eac0604ad7eafb0996da39a21b54b6e35af2f8fb79ac
-      size: 3665
+      sha256: 6910d9b2aa82346eed316cb426078c7a23ec7d3edba67e7473c0378663ac7932
+      size: 3729
     version: 0.1.0.0
   original:
-    commit: 1bcb9bd0668bba216bfd8efb399b47659140ab67
+    commit: 6fac99044ff82b540dd306881526541d83a97d8c
     git: https://github.com/codedownio/notebook-language-server-core.git
 - completed:
     commit: 41564ba46285ef693f2f1441b6d005925ff4ed93
